@@ -1,4 +1,4 @@
-# Global Data Functions
+# Command List
 
 | Command | Description |
 | ------------- | ------------- |
