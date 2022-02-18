@@ -1,1 +1,3 @@
-Welcome to the WordSpell wiki!
+## Table of Contents
+
+* [Global Data Functions](https://github.com/zaegun/WordSpell/wiki/Global-Data-Functions)
