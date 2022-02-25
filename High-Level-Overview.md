@@ -1,7 +1,12 @@
+
+![title](https://user-images.githubusercontent.com/90519597/155803576-20d1ce07-d2a6-4747-bf2c-bd8a1264dd91.png)
+
 ### Start Up Activity
 * Start Up
    - Load Data.
    - Creates Global Object with data.
+
+![main_menu](https://user-images.githubusercontent.com/90519597/155803771-81e85dde-d61b-48dd-9c83-88fddf733dad.png)
 
 ### Main Menu Activity
 * Start up
@@ -17,6 +22,8 @@
       - Using the number, randomly generate a list of words.
       - Add the list to the Singleton.
       - Go to the Word Spell Activity.
+
+![word_spell](https://user-images.githubusercontent.com/90519597/155803792-187bcbcc-bcb0-4ae9-85ff-f97b2ebb1f44.png)
 
 ### Word Spell Activity
 * Start up
@@ -35,6 +42,8 @@
    - Update score for that word.
    - Tick up the tracking variable and iterate through the rest of the list repeating the above process until finished.
    - Once all words have been spelled, automatically go to the results screen.
+
+![results](https://user-images.githubusercontent.com/90519597/155803807-49436c91-bf03-4dab-b24a-619ef7e8c0c1.png)
 
 ### Result Activity
 *  Startup
