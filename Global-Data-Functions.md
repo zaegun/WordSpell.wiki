@@ -11,4 +11,5 @@
 | Global.getTrackNum() | Gets the tracking number. This is the number of words the user wants to go spell.  |
 | Global.setTrackNum(<_Int_>)  | Sets the tracking number. This is the number of words the user wants to go through.  |
 | Global.resetTrackNum()  | Resets the tracking number to 0.  |
+| Global.getResultsData(_List_<_String_>) | Returns a list of Word Data objects based off the supplied list of Strings. Unlike the working list that only has the word names in the list, this contains Word Data objects that contain score and other information associated with the word. |
 | Global.getTestList()  | FOR TESTING ONLY. Returns a MutableList<_String_> of ["apple", "truck", "school"]. It also randomly assigns each of those words a score. Tracking number is set to 3. Scores and tracking number can be setget using the normal methods listed above.   |
